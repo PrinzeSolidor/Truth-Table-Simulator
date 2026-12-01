@@ -1,0 +1,20 @@
+# Visual Studio / .NET
+.vs/
+**/.vs/
+[Bb]in/
+**/[Bb]in/
+[Oo]bj/
+**/[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+packages/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.cache
+*.log
+*.tmp
+*.bak
+Thumbs.db
+.DS_Store

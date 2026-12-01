@@ -1,0 +1,27 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.3.32825.248
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{F184B08F-C81C-45F6-A57F-5ABD9991F28F}") = "Truth Table Simulator", "Truth Table Simulator\Truth Table Simulator.vbproj", "{51A4A3FB-237C-4FC2-91BA-867ACB5992E2}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{99BC19EA-5420-4E14-83C2-9815DABACB51}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{51A4A3FB-237C-4FC2-91BA-867ACB5992E2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{51A4A3FB-237C-4FC2-91BA-867ACB5992E2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{51A4A3FB-237C-4FC2-91BA-867ACB5992E2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{51A4A3FB-237C-4FC2-91BA-867ACB5992E2}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {0B2C0A6B-6674-4849-8DD5-BA549B19E018}
+	EndGlobalSection
+EndGlobal
